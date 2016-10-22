@@ -1,6 +1,6 @@
 Registry Milestone-2
 
-Registry is sued by all other Micro-services to log data. Registry has an API through which other Micro-services can log the data. Registry is not considered as Micro-service. Hence we are not running it inside in docker container.
+Registry is used by all other Micro-services to log data. Registry has an API through which other Micro-services can log the data. Registry is not considered as Micro-service. Hence we are not running it inside in docker container.
 
 **Registry API**:
 
