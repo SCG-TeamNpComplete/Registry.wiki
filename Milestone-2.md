@@ -4,7 +4,10 @@ Registry is used by all other Micro-services to log data. Registry has an API th
 
 **Registry API**:
 
-**Endpoint**: http://ec2-35-161-48-143.us-west-2.compute.amazonaws.com:8080/gateway/message/saveData
+**Endpoint**: 
+Production URL server: http://ec2-35-161-48-143.us-west-2.compute.amazonaws.com:8080/gateway/message/saveData
+
+Test URL Server : http://ec2-35-160-137-157.us-west-2.compute.amazonaws.com:8080/gateway/message/saveData
 
 **HTTP Method**: POST
 
